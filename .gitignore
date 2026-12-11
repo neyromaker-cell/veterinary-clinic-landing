@@ -1,0 +1,58 @@
+# Локальные данные рабочего пространства
+.local/
+
+# Реальное окружение и локальные варианты (безопасные шаблоны оставляем)
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Случайные каталоги с секретами внутри проекта
+secrets/
+.secrets/
+
+# Приватные ключи и хранилища учётных данных
+*.pem
+*.key
+*.p12
+*.pfx
+*.pkcs12
+*.jks
+*.keystore
+*.kdbx
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+credentials.json
+credentials
+.netrc
+
+# Зависимости и виртуальные окружения
+node_modules/
+.venv/
+venv/
+__pycache__/
+
+# Кэши инструментов
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Временные файлы, журналы и локальные резервные копии
+*.log
+*.tmp
+*.temp
+*.bak
+*.old
+*.swp
+*~
+
+# Служебные файлы Windows и macOS
+Thumbs.db
+Desktop.ini
+.DS_Store

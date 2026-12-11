@@ -1,0 +1,7 @@
+# Определять текстовые файлы автоматически и нормализовать окончания строк.
+* text=auto
+
+# Скрипты POSIX используют LF; сценарии Windows — CRLF.
+*.sh text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
