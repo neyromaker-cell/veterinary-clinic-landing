@@ -8,7 +8,8 @@
 - Локальные служебные данные: `.local/` (исключён из Git).
 - Внешний каталог секретов создаётся отдельно для этого рабочего пространства; его абсолютный путь хранится только в `.local/paths.json`.
 - Лендинг: `index.html`, `styles.css`, `script.js`, `assets/clinic-pet.svg`; история этапов: `CHANGELOG.md`.
-- Workflow публикации в GitHub Pages: `.github/workflows/pages.yml`; удалённый репозиторий ещё не подключён.
+- Workflow публикации в GitHub Pages: `.github/workflows/pages.yml`; публичный репозиторий подключён как `origin`.
+- Публичная страница: `https://neyromaker-cell.github.io/veterinary-clinic-landing/`.
 - Серверная часть и канал онлайн-записи пока отсутствуют; сторонние зависимости не используются.
 
 ## Подтверждённые технологии и среда
