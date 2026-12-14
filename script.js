@@ -15,3 +15,19 @@ if (mobileNav) {
     }
   });
 }
+
+const realDogVideo = document.querySelector(".real-dog-video");
+const reduceMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+function syncDogVideoMotion() {
+  if (!realDogVideo) return;
+
+  if (reduceMotionQuery.matches) {
+    realDogVideo.pause();
+  } else {
+    realDogVideo.play().catch(() => {});
+  }
+}
+
+syncDogVideoMotion();
+reduceMotionQuery.addEventListener?.("change", syncDogVideoMotion);

@@ -316,6 +316,16 @@ h2 em {
   filter: drop-shadow(0 22px 24px rgb(52 64 48 / 10%));
 }
 
+.real-dog-video {
+  aspect-ratio: 1 / 1;
+  border: 12px solid rgb(255 254 249 / 88%);
+  border-radius: 48% 52% 46% 54% / 52% 46% 54% 48%;
+  background: #d9e5d5;
+  object-fit: cover;
+  object-position: 50% 48%;
+  box-shadow: 0 18px 44px rgb(52 64 48 / 12%);
+}
+
 .floating-note {
   position: absolute;
   right: -2px;
